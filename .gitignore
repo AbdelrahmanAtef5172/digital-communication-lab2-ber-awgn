@@ -1,0 +1,27 @@
+# Reports - not published
+Lab2_report.pdf
+Lab2_DigitalComm.pdf
+*.pdf
+report/
+reports/
+
+# MATLAB
+*.asv
+*.mex*
+*.slx
+*.mdl
+*.mat
+matlab.mat
+octave-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# MATLAB figure backups
+*.fig.bak
+
+# Logs
+*.log
